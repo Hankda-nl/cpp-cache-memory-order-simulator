@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "tool_version": "1.0.0",
+  "mode": "cache",
+  "configuration": {
+    "mapping": "direct-mapped",
+    "capacity_bytes": 64,
+    "line_size_bytes": 16,
+    "line_count": 4,
+    "write_policy": "write-through",
+    "write_allocate": true,
+    "fault_injection": "none"
+  },
+  "stats": {
+    "accesses": 24,
+    "reads": 17,
+    "writes": 7,
+    "hits": 11,
+    "misses": 13,
+    "hit_rate": 0.458333,
+    "evictions": 9,
+    "dirty_evictions": 0,
+    "memory_reads": 13,
+    "memory_writes": 7,
+    "dirty_lines_at_end": 0
+  }
+}
