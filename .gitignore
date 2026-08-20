@@ -1,5 +1,4 @@
 /bin/
-/results/*.json
-/results/*.txt
+/results/
 __pycache__/
 *.pyc
